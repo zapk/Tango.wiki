@@ -24,7 +24,7 @@ void GuiControl::tangoScaleTo (
 )
 ```
 
-Virtually the same as `GuiControl::tangoMoveTo`, except it scales a GuiControl instead of moving it.
+Virtually the same as [`GuiControl::tangoMoveTo`](#guicontroltangomoveto), except it scales a GuiControl instead of moving it.
 
 ###GuiControl::tangoSetPosition
 
