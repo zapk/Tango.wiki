@@ -1,5 +1,3 @@
-#Easing
-
 The easing formulas currently available in Tango are:
 
 - quad
