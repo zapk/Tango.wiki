@@ -1,5 +1,3 @@
-#Functions
-
 ###GuiControl::tangoMoveTo
 
 ```c#
