@@ -10,6 +10,9 @@ void GuiControl::tangoMoveTo (
 )
 ```
 
+Example:
+```myGuiControl.tangoMoveTo("100 200", 1000, "expo");```
+
 A function to smoothly move a GuiControl to a specified position, with [optional easing](https://github.com/Zapk/Tango/wiki/Easing).
 
 ###GuiControl::tangoScaleTo
@@ -24,6 +27,9 @@ void GuiControl::tangoScaleTo (
 )
 ```
 
+Example:
+```myGuiControl.tangoScaleTo("96 96", 500, "circ");```
+
 Virtually the same as [`GuiControl::tangoMoveTo`](#guicontroltangomoveto), except it scales a GuiControl instead of moving it.
 
 ###GuiControl::tangoSetPosition
@@ -34,6 +40,9 @@ void GuiControl::tangoSetPosition (
 	Vector2F xy — The position to set the GuiControl to, relative to its parent.
 )
 ```
+
+Example:
+```myGuiControl.tangoSetPosition("20 0");```
 
 A function to snap a GuiControl to a desired position.
 
