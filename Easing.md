@@ -9,7 +9,7 @@ The easing formulas currently available in Tango are:
 - elastic
 - linear
 
-###Selective Examples
+### Selective Examples
 
 Exponential ( expo )
 
