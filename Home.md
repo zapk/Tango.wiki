@@ -1,10 +1,10 @@
-#Tango
+# Tango
 
 Tango is a small API / library that allows the seamless movement and scaling of GUI objects. It allows easing, to make the experience smoother and richer.
 
 It also includes a scrollbar-friendly function for setting the position of GUI objects.
 
-###Quick Examples
+### Quick Examples
 
 Shown here is the authentication bar sliding on-screen with ease. Doing so with some side-parted elements can relieve the user of being overwhelmed.
 
