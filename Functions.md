@@ -1,4 +1,4 @@
-###GuiControl::tangoMoveTo
+### GuiControl::tangoMoveTo
 
 ```c#
 void GuiControl::tangoMoveTo (
@@ -15,7 +15,7 @@ Example:
 
 A function to smoothly move a GuiControl to a specified position, with [optional easing](https://github.com/Zapk/Tango/wiki/Easing).
 
-###GuiControl::tangoScaleTo
+### GuiControl::tangoScaleTo
 
 ```c#
 void GuiControl::tangoScaleTo (
@@ -32,7 +32,7 @@ Example:
 
 Virtually the same as [`GuiControl::tangoMoveTo`](#guicontroltangomoveto), except it scales a GuiControl instead of moving it.
 
-###GuiControl::tangoSetPosition
+### GuiControl::tangoSetPosition
 
 ```c#
 void GuiControl::tangoSetPosition (
